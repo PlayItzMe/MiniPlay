@@ -1,0 +1,12 @@
+# Sécurité — NE JAMAIS committer ces fichiers
+.env
+
+# Dépendances
+node_modules/
+
+# Base de données (contient les données des membres)
+*.db
+
+# Logs
+*.log
+npm-debug.log*
