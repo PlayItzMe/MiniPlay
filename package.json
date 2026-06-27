@@ -4,7 +4,7 @@
   "description": "Bot Discord avec système de niveaux XP",
   "main": "index.js",
   "scripts": {
-    "start":  "node index.js",
+    "start": "node index.js",
     "deploy": "node deploy-commands.js"
   },
   "keywords": [],
@@ -13,7 +13,7 @@
   "type": "commonjs",
   "dependencies": {
     "discord.js": "^14.26.4",
-    "dotenv":     "^16.4.7",
-    "sqlite3":    "^6.0.1"
+    "dotenv": "^16.4.7",
+    "sqlite3": "^5.1.6"
   }
 }
